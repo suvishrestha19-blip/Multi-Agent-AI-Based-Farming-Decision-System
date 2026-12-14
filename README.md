@@ -106,7 +106,7 @@ The proposed system integrates multiple AI components:
 ```text
 AI-Smart-Farming-System/
 │
-├── Smart_Farming_Project.ipynb
+├── smartfarming.ipynb
 │
 ├── README.md
 ```
